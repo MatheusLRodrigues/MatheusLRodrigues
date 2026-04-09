@@ -1,5 +1,5 @@
 # 💫 About Me:
-Currently working on At the moment I'm working @IBM as Infrastructure Specialist, but every other day I'm studying to become a Java Developer<br>I’m looking for help with Would be great to have some help in some knowledge that I don't have yet, like AWS or RabbitMQ<br>At the moment I'm learning about SpringBoot and MongoDB/MySQL<br>
+Currently working on At the moment I'm working @IBM as Infrastructure Specialist, but every other day I'm studying to become a Java Developer<br>I’m looking for help with developing, would be great to have some help in some knowledge that I don't have yet, like AWS or RabbitMQ<br>At the moment I'm learning about SpringBoot and MongoDB/MySQL<br>
 
 
 # 💻 Tech Stack:
